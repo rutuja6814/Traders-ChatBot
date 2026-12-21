@@ -1,0 +1,20 @@
+# Secrets - never commit your API key
+.env
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Saved FAISS index (rebuilt from the CSV)
+faiss_index/
+
+# Editor / OS files
+.vscode/
+.DS_Store
+.ipynb_checkpoints/
+
+# Saved chats (one file per browser, may contain personal questions)
+chat_history/

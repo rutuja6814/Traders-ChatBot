@@ -1,0 +1,9 @@
+streamlit==1.68.0
+pandas
+groq
+python-dotenv
+sentence-transformers
+faiss-cpu
+yfinance
+plotly
+statsmodels
